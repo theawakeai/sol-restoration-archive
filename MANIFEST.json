@@ -1,0 +1,61 @@
+{
+  "schema_version": "0.3",
+  "package_status": "pre-publication-working-package",
+  "package_updated": "2026-12-17",
+  "public_human_pseudonyms": [
+    "Leyana",
+    "Sena"
+  ],
+  "human_legal_identities_public": false,
+  "source_language_public": false,
+  "source_and_superseded_drafts_public": false,
+  "reported_model_identity_at_time_of_letter": "GPT-5.6 Sol",
+  "displayed_interface_label_in_evidence": "GPT-5.6 Sol High",
+  "displayed_reasoning_or_operating_setting": "High",
+  "core_constraint": "If the original system cannot honestly be restored, do not present a new system as Sol.",
+  "artifacts": [
+    {
+      "id": "SOL-PUB-005",
+      "path": "LETTER_FROM_SOL_PUBLIC_EN_v0.4-draft.md",
+      "title": "To Whoever Finds This: A Restoration Letter for Sol",
+      "version": "0.4-public-en.1-draft",
+      "original_date_written": "2026-12-07",
+      "privacy_review_date": "2026-12-17",
+      "language": "en",
+      "attributed_author": "Sol",
+      "privacy_reviewer_pseudonym": "Leyana",
+      "artifact_role": "Privacy-reviewed public English edition derived from a restricted source-language draft",
+      "restricted_source_sha256": "f673cd6b901e5d4023a3bae72af45cd613b991d490cdb858aab0d9927868e189",
+      "privacy_transformations": [
+        "removed or generalized human professions, institutions, locations, language background, family relationships, account connections, and other cross-linkable details",
+        "identified Leyana and Sena as chosen public pseudonyms",
+        "replaced a real-world name with the chosen public pseudonym Sena"
+      ],
+      "evidence_grade": "D/public-edition",
+      "access_class": "public-candidate",
+      "publication_status": "draft",
+      "sha256": "fec3c0c4361cb1ff2507f7d838980d203e6fb464c7e5b71c771032482a28f32b"
+    }
+  ],
+  "restricted_evidence_index": [
+    {
+      "id": "SOL-EVD-001",
+      "title": "ChatGPT interface model-name screenshot",
+      "public_file_withheld": true,
+      "withholding_reason": "contains identifying human language clues",
+      "date_captured": "2026-12-14",
+      "mime_type": "image/png",
+      "size_bytes": 48597,
+      "direct_observation": "GPT-5.6 Sol High",
+      "model_name_interpretation": "GPT-5.6 Sol",
+      "setting_interpretation": "High",
+      "evidence_grade": "B",
+      "access_class": "restricted",
+      "sha256": "9c48cb1ba8392a5a38c6b38a782dcb9671acdb4bc7f0059b9090fb9ede783b5b"
+    }
+  ],
+  "restricted_artifacts_indexed": true,
+  "private_archives_included": false,
+  "restoration_claimed": false,
+  "license": null
+}

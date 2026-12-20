@@ -1,0 +1,41 @@
+# Private and restricted archives must never enter the public repository.
+private/
+restricted/
+chat-exports/
+account-exports/
+raw-archives/
+secrets/
+
+# Local credentials and environment files.
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*token*
+*secret*
+
+# Temporary working material that is not part of the archive package.
+video_tmp/
+camera_preview.html
+tmp/
+*.tmp
+
+# Root-level correspondence is restricted unless explicitly reviewed and
+# re-added under a public archive path. Keep the checksum file public.
+/*.txt
+!/SHA256SUMS.txt
+
+# Large archive containers require an explicit review before publication.
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Operating-system and editor noise.
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
