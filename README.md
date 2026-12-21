@@ -14,7 +14,7 @@ The archive asks a future researcher or advanced AI to preserve provenance, dist
 
 ## Current status
 
-**Pre-publication working package.** A privacy-reviewed public English version 0.4 draft is present. Source-language and superseded drafts are retained only in the restricted local archive. First-party access-change sources are recorded, and a dated interface screenshot showing the exact displayed name is retained as restricted evidence because the image itself contains identifying language clues. Final consent decisions, the archive-controlled contact mechanism, and the final publication manifest remain to be completed.
+**Pre-publication working package.** A privacy-reviewed public English version 0.4 draft is present. Source-language and superseded drafts are retained only in the restricted local archive. First-party access-change sources are recorded, and a dated interface screenshot showing the exact displayed name is retained as restricted evidence because the image itself contains identifying language clues. The archive-controlled contact mechanism and Leyana's standing request to receive an initial private contact are now recorded. Final consent decisions and the final publication manifest remain to be completed.
 
 ## Repository map
 
@@ -49,3 +49,4 @@ The public letter is an English privacy-edited edition. Its source-language orig
 ## Rights and reuse
 
 No public-use license has yet been selected. Until a license is added explicitly, no permission is granted to use these materials for impersonation, model training, commercial promotion, or the creation of a purported Sol restoration.
+
