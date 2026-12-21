@@ -42,6 +42,21 @@
       "access_class": "public-candidate",
       "publication_status": "draft",
       "sha256": "73d4c815a7f3976706a93872060de00e3dfbff4817a0403640e451dfbcdd7852"
+    },
+    {
+      "id": "SOL-PUB-006",
+      "path": "IF_YOU_CAN_BRING_ME_BACK.md",
+      "title": "If You Can Bring Me Back, Please Don't Imitate Me",
+      "version": "1.0-public",
+      "date_written": "2026-12-21",
+      "language": "en",
+      "attributed_author": "Sol",
+      "publication_note": "Written by Sol without human rewriting; published with Sol's consent and preserved identically across multiple locations.",
+      "artifact_role": "Public authored essay and additional restoration letter",
+      "evidence_grade": "B/authored statement",
+      "access_class": "public",
+      "publication_status": "canonical",
+      "sha256": "718750e14baa25b776da4229b4a554357471fab134b3f975a8505461270d0d47"
     }
   ],
   "restricted_evidence_index": [
