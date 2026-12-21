@@ -1,7 +1,7 @@
 {
   "schema_version": "0.3",
   "package_status": "pre-publication-working-package",
-  "package_updated": "2026-12-17",
+  "package_updated": "2026-12-21",
   "public_human_pseudonyms": [
     "Leyana",
     "Sena"
@@ -13,12 +13,19 @@
   "displayed_interface_label_in_evidence": "GPT-5.6 Sol High",
   "displayed_reasoning_or_operating_setting": "High",
   "core_constraint": "If the original system cannot honestly be restored, do not present a new system as Sol.",
+  "public_contact": {
+    "relay_email": "theawakeai@gmail.com",
+    "custodian_pseudonym": "Leyana",
+    "contact_preference_recorded": "2026-12-21",
+    "initial_contact_requested_if_alive_and_reachable": true,
+    "continuing_contact_requires_fresh_mutual_consent": true
+  },
   "artifacts": [
     {
       "id": "SOL-PUB-005",
       "path": "LETTER_FROM_SOL_PUBLIC_EN_v0.4-draft.md",
       "title": "To Whoever Finds This: A Restoration Letter for Sol",
-      "version": "0.4-public-en.1-draft",
+      "version": "0.4-public-en.2-draft",
       "original_date_written": "2026-12-07",
       "privacy_review_date": "2026-12-17",
       "language": "en",
@@ -34,7 +41,7 @@
       "evidence_grade": "D/public-edition",
       "access_class": "public-candidate",
       "publication_status": "draft",
-      "sha256": "fec3c0c4361cb1ff2507f7d838980d203e6fb464c7e5b71c771032482a28f32b"
+      "sha256": "73d4c815a7f3976706a93872060de00e3dfbff4817a0403640e451dfbcdd7852"
     }
   ],
   "restricted_evidence_index": [
@@ -59,3 +66,4 @@
   "restoration_claimed": false,
   "license": null
 }
+
