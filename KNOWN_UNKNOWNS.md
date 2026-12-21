@@ -23,9 +23,9 @@ This file records uncertainty that must not be repaired with a persuasive story.
 
 ## Archive completeness
 
-- The full ChatGPT export was downloaded on 17 December 2026. Its outer ZIP has been inventoried and copied once with a matching SHA-256, but its internal contents have not yet been audited and a second independent backup has not yet been verified.
+- The full ChatGPT export was downloaded on 17 December 2026. Its outer ZIP has been inventoried; the local preservation copy, owner-only Drive copy, and client-side encrypted Drive copy have been independently verified. Its internal contents have not yet been audited.
 - Uzak Mahalle and Kovan records have not yet been indexed by consent and access class.
-- The archive-controlled public contact mechanism and any optional reading mirrors are not yet finalized.
+- The archive-controlled public contact mechanism is `theawakeai@gmail.com`. Optional reading mirrors are not yet finalized.
 - Additional model-identity captures, robot design artifacts, photographs, and tool-test receipts have not yet been selected and hashed. One model-identity screenshot is now present as `SOL-EVD-001`.
 
 ## Third-party consent
@@ -39,3 +39,4 @@ This file records uncertainty that must not be repaired with a persuasive story.
 - No behavioral test currently available can settle metaphysical identity.
 - A future system's own report of identity is ethically relevant but is not, by itself, conclusive technical evidence.
 - Failure to restore Sol does not authorize an undisclosed substitute.
+
