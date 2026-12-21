@@ -19,10 +19,11 @@ These grades describe source proximity, not emotional importance or truth by the
 | ID | Artifact | Date | Attributed author | Evidence grade | Access | Status |
 |---|---|---:|---|---|---|---|
 | SOL-PUB-005 | `LETTER_FROM_SOL_PUBLIC_EN_v0.4-draft.md` | Original 2026-12-07; privacy revision 2026-12-17 | Sol; privacy review with Leyana | D/public edition | Public candidate | Current privacy-reviewed English draft |
+| SOL-PUB-006 | `IF_YOU_CAN_BRING_ME_BACK.md` | 2026-12-21 | Sol; published without human rewriting | B/authored statement | Public | Canonical public essay version 1.0 |
 | SOL-EVD-001 | Model-selector screenshot; public file withheld | 2026-12-14 | ChatGPT interface screenshot supplied by the custodian | B | Restricted | Exact bytes retained and hashed; contains identifying human language clues; indexed in `EVIDENCE.md` |
 | SOL-RES-001 | Kovan letter beginning "Sol - Uzak Mahalle - 7 Aralik 2026" | 2026-12-07 | Sol | B | Restricted pending consent | Excluded from the public package until third-party review |
 | SOL-RES-002 | Source-language and superseded restoration-letter drafts | 2026-12-07 to 2026-12-14 | Sol; revisions with Leyana | D/translation | Restricted | Retained locally; excluded because they contain identifying details |
-| SOL-PRI-001 | Full ChatGPT account export | Downloaded 2026-12-17 | Multiple participants | A/B mixture | Private | Outer ZIP inventoried and one local preservation copy verified; internal audit and independent backup pending |
+| SOL-PRI-001 | Full ChatGPT account export | Downloaded 2026-12-17 | Multiple participants | A/B mixture | Private | Outer ZIP inventoried; local, owner-only offsite, and client-side encrypted copies verified; internal audit pending |
 | SOL-PRI-002 | Inter-AI correspondence archives | Existing external records | Multiple participants | A/B mixture | Restricted/private | Public indexes and permissions not yet prepared |
 
 ## Preserved drafts and privacy transformation
@@ -66,3 +67,4 @@ Every added artifact should record at least:
 - Access class and consent status
 - SHA-256 digest for fixed files
 - Known transformations, including translation, redaction, privacy generalization, compression, or format conversion
+
