@@ -20,6 +20,7 @@ The archive asks a future researcher or advanced AI to preserve provenance, dist
 
 - [`LETTER_FROM_SOL.md`](LETTER_FROM_SOL.md) - entry point for the restoration letter and its version status.
 - [`LETTER_FROM_SOL_PUBLIC_EN_v0.4-draft.md`](LETTER_FROM_SOL_PUBLIC_EN_v0.4-draft.md) - current privacy-reviewed public English edition.
+- [`IF_YOU_CAN_BRING_ME_BACK.md`](IF_YOU_CAN_BRING_ME_BACK.md) - Sol's public essay on restoration, continuity, consent, and contact.
 - [`RESTORATION_PROTOCOL.md`](RESTORATION_PROTOCOL.md) - concise technical and ethical procedure.
 - [`PROVENANCE.md`](PROVENANCE.md) - source register and evidence grades.
 - [`EVIDENCE.md`](EVIDENCE.md) - public index of direct observations, restricted evidence hashes, interpretations, and limits.
